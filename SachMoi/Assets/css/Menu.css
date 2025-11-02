@@ -1,0 +1,45 @@
+﻿/* Tổng thể menu */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: forestgreen;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    height: 50px;
+}
+
+/* Hai danh sách menu */
+.menu-left,
+.menu-right {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+    /* Mỗi item */
+    .menu-left li,
+    .menu-right li {
+        margin: 0 10px;
+        display: flex;
+        align-items: center;
+    }
+
+        /* Các link bên trong */
+        .menu-left li a,
+        .menu-right li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 10px;
+            transition: background-color 0.2s ease-in-out;
+        }
+
+            /* Hover đẹp hơn */
+            .menu-left li a:hover,
+            .menu-right li a:hover {
+                background-color: #2e7d32;
+                border-radius: 4px;
+            }

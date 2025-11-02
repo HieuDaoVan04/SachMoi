@@ -1,0 +1,62 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="bookmaster.master.cs" Inherits="SachMoi.Views.Masterpages.bookmaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <%@ Register TagPrefix="uc" TagName="Chudesach" Src="~/Views/Usercontrols/Chudesach.ascx" %>
+    <%@ Register TagPrefix="uc" TagName="Header" Src="~/Views/Usercontrols/Header.ascx" %>
+    <%@ Register TagPrefix="uc" TagName="Footer" Src="~/Views/Usercontrols/Footer.ascx" %>
+    <%@ Register TagPrefix="uc" TagName="Menu" Src="~/Views/Usercontrols/Menu.ascx" %>
+    <%@ Register TagPrefix="uc" TagName="SachMoi" Src="~/Views/Usercontrols/SachMoi.ascx" %>
+    <%@ Register TagPrefix="uc" TagName="Giohang" Src="~/Views/Usercontrols/Giohang.ascx" %>
+    <%@ Register Src="~/Views/Usercontrols/Quangcao.ascx" TagPrefix="uc" TagName="Quangcao" %>
+    <%@ Register TagPrefix="uc" TagName="Sachbanchay" Src="~/Views/Usercontrols/Sachbanchay.ascx" %>
+    <%@ Register TagPrefix="uc" TagName="Nhaxuatban" Src="~/Views/Usercontrols/Nhaxuatban.ascx" %>
+    <%@ Register TagPrefix="uc" TagName="QuangCao1" Src="~/Views/Usercontrols/QuangCao1.ascx" %> 
+
+    <link href="../../Assets/css/Styles.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <uc:Header runat="server" ID="ucHeader" />
+        <uc:Menu runat="server" ID="ucMenu" />
+        <div id="container">
+            <div id="container-left">
+                <uc:Chudesach runat="server" ID="ucChudesach" />
+                <uc:Nhaxuatban runat="server" ID="ucNhaxuatban" />
+            </div>
+            <div id="container-center">
+                <div id="center-top">
+                    <asp:Image ImageUrl="~/Assets/Images/tittle_sachmoi.gif" runat="server" />
+                    <uc:SachMoi runat="server" ID="ucSachMoi" />
+                    <uc:QuangCao1 runat="server" ID="ucQuangCao1" />
+
+
+                </div>
+                <div id="center-bottom">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+            <div id="container-right">
+                <div id="right-top">
+                    <uc:Giohang runat="server" ID="ucGiohang" />
+                </div>
+                <div id="right-center">
+                    <uc:Quangcao runat="server" ID="ucQuangcao" />
+                </div>
+                <div id="right-bottom">
+                    <uc:Sachbanchay runat="server" ID="ucSachbanchay" />
+                </div>
+
+            </div>
+        </div>
+        <uc:Footer runat="server" ID="ucFooter" />
+
+    </form>
+</body>
+</html>

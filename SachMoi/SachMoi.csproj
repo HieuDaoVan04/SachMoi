@@ -1,0 +1,363 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B1D730FA-3FEF-47F1-A2DA-F8026E2CD9F4}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SachMoi</RootNamespace>
+    <AssemblyName>SachMoi</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44322</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\css\Footer.css" />
+    <Content Include="Assets\css\Menu.css" />
+    <Content Include="Assets\css\Quangcao.css" />
+    <Content Include="Assets\css\SachMoi.css" />
+    <Content Include="Assets\css\Styles.css" />
+    <Content Include="Assets\css\Giohang.css" />
+    <Content Include="Assets\Images\bg_menu_top.jpg" />
+    <Content Include="Assets\Images\Giohang.gif" />
+    <Content Include="Assets\Images\icon_list.jpg" />
+    <Content Include="Assets\Images\muitendo.gif" />
+    <Content Include="Assets\Images\Nen_banner.jpg" />
+    <Content Include="Assets\Images\nut_chonmua.gif" />
+    <Content Include="Assets\Images\QC_01.gif" />
+    <Content Include="Assets\Images\QC_02.gif" />
+    <Content Include="Assets\Images\QC_03.gif" />
+    <Content Include="Assets\Images\QC_04.gif" />
+    <Content Include="Assets\Images\Sotien.gif" />
+    <Content Include="Assets\Images\tittle_sachmoi.gif" />
+    <Content Include="Assets\Images\Upload\01.jpg" />
+    <Content Include="Assets\Images\Upload\130318.jpg" />
+    <Content Include="Assets\Images\Upload\130499.jpg" />
+    <Content Include="Assets\Images\Upload\20230429_140728.jpg" />
+    <Content Include="Assets\Images\Upload\4f6364185dd7eSMS.jpg" />
+    <Content Include="Assets\Images\Upload\Anhcogaihalan.jpg" />
+    <Content Include="Assets\Images\Upload\Gt_Thcb.jpg" />
+    <Content Include="Assets\Images\Upload\HaNoiCom.png" />
+    <Content Include="Assets\Images\Upload\Kt.jpg" />
+    <Content Include="Assets\Images\Upload\KT0001.jpg" />
+    <Content Include="Assets\Images\Upload\KT0002.jpg" />
+    <Content Include="Assets\Images\Upload\KT0003.jpg" />
+    <Content Include="Assets\Images\Upload\KT0004.jpg" />
+    <Content Include="Assets\Images\Upload\KT0005.jpg" />
+    <Content Include="Assets\Images\Upload\KT0006.jpg" />
+    <Content Include="Assets\Images\Upload\KT0007.jpg" />
+    <Content Include="Assets\Images\Upload\KT0008.jpg" />
+    <Content Include="Assets\Images\Upload\KT0009.jpg" />
+    <Content Include="Assets\Images\Upload\LTWeb2005.jpg" />
+    <Content Include="Assets\Images\Upload\Me.jpg" />
+    <Content Include="Assets\Images\Upload\Oracle.jpg" />
+    <Content Include="Assets\Images\Upload\P0001.jpg" />
+    <Content Include="Assets\Images\Upload\P_0001.jpg" />
+    <Content Include="Assets\Images\Upload\QC_BEN.png" />
+    <Content Include="Assets\Images\Upload\QC_CBV.png" />
+    <Content Include="Assets\Images\Upload\QC_LT.png" />
+    <Content Include="Assets\Images\Upload\Sample.jpg" />
+    <Content Include="Assets\Images\Upload\SMS.JPg" />
+    <Content Include="Assets\Images\Upload\TH001.jpg" />
+    <Content Include="Assets\Images\Upload\TH002.jpg" />
+    <Content Include="Assets\Images\Upload\TH003.jpg" />
+    <Content Include="Assets\Images\Upload\TH004.jpg" />
+    <Content Include="Assets\Images\Upload\TH005.jpg" />
+    <Content Include="Assets\Images\Upload\TH006.jpg" />
+    <Content Include="Assets\Images\Upload\TH007.jpg" />
+    <Content Include="Assets\Images\Upload\TH008.jpg" />
+    <Content Include="Assets\Images\Upload\THCB.jpg" />
+    <Content Include="Assets\Images\Upload\TiengAnh01.jpg" />
+    <Content Include="Views\Pages\ChiTietDonHang.aspx" />
+    <Content Include="Views\Pages\Chitietsach.aspx" />
+    <Content Include="Views\Pages\DangKy.aspx" />
+    <Content Include="Views\Pages\DangNhap.aspx" />
+    <Content Include="Views\Pages\GioHang.aspx" />
+    <Content Include="Views\Pages\Index.aspx" />
+    <Content Include="Views\Pages\LichSuDon.aspx" />
+    <Content Include="Views\Pages\Sachtheochude.aspx" />
+    <Content Include="Views\Pages\Sachtheonxb.aspx" />
+    <Content Include="Views\Pages\TaiKhoan.aspx" />
+    <Content Include="Views\Pages\XacNhanDonHang.aspx" />
+    <Content Include="Views\Usercontrols\Chudesach.ascx" />
+    <Content Include="Views\Usercontrols\Footer.ascx" />
+    <Content Include="Views\Usercontrols\Giohang.ascx" />
+    <Content Include="Views\Usercontrols\Header.ascx" />
+    <Content Include="Views\Usercontrols\LichSuDon.ascx" />
+    <Content Include="Views\Usercontrols\Menu.ascx" />
+    <Content Include="Views\Usercontrols\Nhaxuatban.ascx" />
+    <Content Include="Views\Usercontrols\Quangcao.ascx" />
+    <Content Include="Views\Usercontrols\QuangCao1.ascx" />
+    <Content Include="Views\Usercontrols\Sachbanchay.ascx" />
+    <Content Include="Views\Usercontrols\SachMoi.ascx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Views\Pages\ChiTietDonHang.aspx.cs">
+      <DependentUpon>ChiTietDonHang.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\ChiTietDonHang.aspx.designer.cs">
+      <DependentUpon>ChiTietDonHang.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\Chitietsach.aspx.cs">
+      <DependentUpon>Chitietsach.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\Chitietsach.aspx.designer.cs">
+      <DependentUpon>Chitietsach.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\DangKy.aspx.cs">
+      <DependentUpon>DangKy.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\DangKy.aspx.designer.cs">
+      <DependentUpon>DangKy.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\DangNhap.aspx.cs">
+      <DependentUpon>DangNhap.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\DangNhap.aspx.designer.cs">
+      <DependentUpon>DangNhap.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\GioHang.aspx.cs">
+      <DependentUpon>GioHang.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\GioHang.aspx.designer.cs">
+      <DependentUpon>GioHang.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\Index.aspx.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\Index.aspx.designer.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\LichSuDon.aspx.cs">
+      <DependentUpon>LichSuDon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\LichSuDon.aspx.designer.cs">
+      <DependentUpon>LichSuDon.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\Sachtheochude.aspx.cs">
+      <DependentUpon>Sachtheochude.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\Sachtheochude.aspx.designer.cs">
+      <DependentUpon>Sachtheochude.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\Sachtheonxb.aspx.cs">
+      <DependentUpon>Sachtheonxb.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\Sachtheonxb.aspx.designer.cs">
+      <DependentUpon>Sachtheonxb.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\TaiKhoan.aspx.cs">
+      <DependentUpon>TaiKhoan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\TaiKhoan.aspx.designer.cs">
+      <DependentUpon>TaiKhoan.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Pages\XacNhanDonHang.aspx.cs">
+      <DependentUpon>XacNhanDonHang.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Pages\XacNhanDonHang.aspx.designer.cs">
+      <DependentUpon>XacNhanDonHang.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Chudesach.ascx.cs">
+      <DependentUpon>Chudesach.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Chudesach.ascx.designer.cs">
+      <DependentUpon>Chudesach.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Footer.ascx.cs">
+      <DependentUpon>Footer.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Footer.ascx.designer.cs">
+      <DependentUpon>Footer.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Giohang.ascx.cs">
+      <DependentUpon>Giohang.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Giohang.ascx.designer.cs">
+      <DependentUpon>Giohang.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Header.ascx.cs">
+      <DependentUpon>Header.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Header.ascx.designer.cs">
+      <DependentUpon>Header.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\LichSuDon.ascx.cs">
+      <DependentUpon>LichSuDon.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\LichSuDon.ascx.designer.cs">
+      <DependentUpon>LichSuDon.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Menu.ascx.cs">
+      <DependentUpon>Menu.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Menu.ascx.designer.cs">
+      <DependentUpon>Menu.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Views\Masterpages\bookmaster.Master.cs">
+      <DependentUpon>bookmaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Masterpages\bookmaster.Master.designer.cs">
+      <DependentUpon>bookmaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Nhaxuatban.ascx.cs">
+      <DependentUpon>Nhaxuatban.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Nhaxuatban.ascx.designer.cs">
+      <DependentUpon>Nhaxuatban.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Quangcao.ascx.cs">
+      <DependentUpon>Quangcao.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Quangcao.ascx.designer.cs">
+      <DependentUpon>Quangcao.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\QuangCao1.ascx.cs">
+      <DependentUpon>QuangCao1.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\QuangCao1.ascx.designer.cs">
+      <DependentUpon>QuangCao1.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Sachbanchay.ascx.cs">
+      <DependentUpon>Sachbanchay.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\Sachbanchay.ascx.designer.cs">
+      <DependentUpon>Sachbanchay.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Usercontrols\SachMoi.ascx.cs">
+      <DependentUpon>SachMoi.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Usercontrols\SachMoi.ascx.designer.cs">
+      <DependentUpon>SachMoi.ascx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <Content Include="Views\Masterpages\bookmaster.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>12148</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44322/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

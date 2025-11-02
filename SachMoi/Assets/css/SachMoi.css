@@ -1,0 +1,19 @@
+﻿.sachmoi-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+    .sachmoi-list li {
+        margin: 4px 0;
+    }
+
+        .sachmoi-list li a {
+            color: #1a0dab;
+            text-decoration: none;
+        }
+
+            .sachmoi-list li a:hover {
+                text-decoration: underline;
+                color: #e91e63;
+            }
